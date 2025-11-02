@@ -1,0 +1,16 @@
+{
+  "conversation": [
+    {
+      "speaker": "Student",
+      "text": "I think the main reason is because people want to feel safe."
+    },
+    {
+      "speaker": "Teacher",
+      "text": "Interesting. Can you clarify what you mean by 'safe' in this context?"
+    },
+    {
+      "speaker": "Student",
+      "text": "Safe emotionally, like not being judged."
+    }
+  ]
+}
